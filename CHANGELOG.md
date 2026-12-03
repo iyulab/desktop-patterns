@@ -9,6 +9,7 @@ release may change the API). Releases up to 0.6.0 are recorded in the git histor
 
 ### Changed
 
+- Takes `@iyulab/desktop-compact` 0.17 as a peer too (`^0.15.1 || ^0.16.0 || ^0.17.0`).
 - Development only: refreshed the transitive test-runner packages that `npm audit` flagged as fixable within their ranges (`qs`, `zod`, and a few more). The published package and its dependencies are unchanged.
 
 ## [0.13.0] - 2026-11-01
