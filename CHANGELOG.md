@@ -7,6 +7,8 @@ release may change the API). Releases up to 0.6.0 are recorded in the git histor
 
 ## [Unreleased]
 
+## [0.13.1] - 2026-12-04
+
 ### Changed
 
 - Takes `@iyulab/desktop-compact` 0.17 as a peer too (`^0.15.1 || ^0.16.0 || ^0.17.0`).
