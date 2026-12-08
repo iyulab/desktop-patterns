@@ -9,6 +9,7 @@ release may change the API). Releases up to 0.6.0 are recorded in the git histor
 
 ### Changed
 
+- Takes `@iyulab/desktop-compact` 0.18 as a peer too (`^0.15.1 || ^0.16.0 || ^0.17.0 || ^0.18.0`), and is developed and tested against it.
 - Development only: refreshed the transitive test-runner packages with published advisories (`cross-spawn`, `ws`) within their ranges. The published package and its dependencies are unchanged.
 
 ## [0.13.1] - 2026-12-04
